@@ -3,6 +3,10 @@ on:
   release:
     types: [published]
 
+defaults:
+  run:
+    shell: bash
+
 jobs:
   release:
     runs-on: ${{ matrix.runtime }}
@@ -33,7 +37,7 @@ jobs:
         with:
           go-version: stable
       - name: Go Build
-        run: go build -o '${{ env.OUTPUT_FILE }}' .
+        run: go build -o "$OUTPUT_FILE" .
       - uses: actions/upload-artifact@v7
         with:
           path: ${{ env.OUTPUT_FILE }}
