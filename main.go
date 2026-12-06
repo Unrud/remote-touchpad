@@ -48,7 +48,7 @@ const (
 	authenticationRateBurst int           = 10
 	challengeLength         int           = 12
 	defaultBind             string        = ":0"
-	version                 string        = "1.5.5"
+	version                 string        = "1.5.6"
 	prettyAppName           string        = "Remote Touchpad"
 )
 

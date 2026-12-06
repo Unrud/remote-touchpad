@@ -23,6 +23,13 @@
     <name translate="no">Unrud</name>
   </developer>
   <releases>
+    <release version="1.5.6" date="2026-12-06">
+      <description>
+        <ul>
+          <li>Update dependencies</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.5.5" date="2026-09-12">
       <description>
         <ul>

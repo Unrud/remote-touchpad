@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.6 (2026-12-06)
+
+* Update dependencies
+
 ## 1.5.5 (2026-09-12)
 
 * Add macOS support
