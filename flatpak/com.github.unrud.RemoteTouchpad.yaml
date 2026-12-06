@@ -25,8 +25,8 @@ modules:
         path: ..
       - type: git
         url: https://github.com/godbus/dbus
-        tag: v5.2.2
-        commit: a8ac15ba63645f02ffd57f4b443203279ab40b30
+        tag: v5.2.4
+        commit: 4e46d5eb6d1926b98ce405d4909cf3588698ace5
         dest: vendor/github.com/godbus/dbus/v5
       - type: git
         url: https://github.com/skip2/go-qrcode
@@ -34,13 +34,13 @@ modules:
         dest: vendor/github.com/skip2/go-qrcode
       - type: git
         url: https://github.com/golang/net
-        tag: v0.59.0
-        commit: 540d04cfe5028e2655754591a4d3e08c586809f2
+        tag: v0.63.0
+        commit: e573c118f8a9bddf68306f814cd38dbe11bf7b10
         dest: vendor/golang.org/x/net
       - type: git
         url: https://github.com/golang/sys
-        tag: v0.48.0
-        commit: 613e2570718ecde85c04e69ebd5585c3881c442c
+        tag: v0.50.0
+        commit: 00227f1d192842e243cba7763c1f9a1fcb1c4344
         dest: vendor/golang.org/x/sys
       - type: file
         path: modules.txt
