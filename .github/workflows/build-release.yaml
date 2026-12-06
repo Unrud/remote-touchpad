@@ -9,6 +9,8 @@ defaults:
 
 jobs:
   release:
+    permissions:
+      contents: write
     runs-on: ${{ matrix.runtime }}
     strategy:
       matrix:
@@ -38,7 +40,8 @@ jobs:
           go-version: stable
       - name: Go Build
         run: go build -o "$OUTPUT_FILE" .
-      - uses: actions/upload-artifact@v7
-        with:
-          path: ${{ env.OUTPUT_FILE }}
-          archive: false
+      - name: Upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" "$OUTPUT_FILE"
